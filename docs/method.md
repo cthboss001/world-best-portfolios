@@ -28,8 +28,8 @@ Every site was opened in a browser and looked at before it was listed. A site th
 
 ## What the evidence column means
 
-- **Award** links to the page of the jury that gave it.
-- **Feature** links to an article about how the site was made.
+- **Award** links to the page of the jury that gave it. Older awards were compared with the site as it looks today, and dropped when the site had since been redesigned.
+- **Feature** links to a Codrops article about the site or a spotlight on its owner.
 - **Own judgement** means no award was found or claimed. The site is here because of the four points above.
 
 ## Known limits

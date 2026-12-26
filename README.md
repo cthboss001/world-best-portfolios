@@ -2,7 +2,7 @@
 
 100 personal sites with unusual, carefully made design. Half belong to software engineers. The other half belong to founders, artists, athletes, writers and other people whose site is about a life and not about code.
 
-I made this to have good examples to study before designing my own site. "Best" is a judgement. [How they were chosen](docs/method.md) explains what was looked at, and the last column shows which picks a jury also liked and which are only my own opinion.
+"Best" is a judgement. [How they were chosen](docs/method.md) explains what was looked at, and the last column shows which picks a jury also liked and which rest on the judgement in this repo alone.
 
 All sites were opened and looked at on 26 December 2026.
 
@@ -11,7 +11,7 @@ All sites were opened and looked at on 26 December 2026.
 <!-- engineers:start -->
 | | Site | Who | Country | What makes it stand out | Evidence |
 |---|---|---|---|---|---|
-| 1 | [Bruno Simon](https://bruno-simon.com/) | Creative developer | France | You drive a small jeep around a 3D world, and the projects are places you run into. | [Awwwards Site of the Year 2019](https://www.awwwards.com/sites/bruno-simon-portfolio) |
+| 1 | [Bruno Simon](https://bruno-simon.com/) | Creative developer | France | You drive a small jeep around a 3D world, and the projects are places you run into. | [Awwwards Portfolio Honors, Dec 2025](https://www.awwwards.com/sites/brunos-portfolio) |
 | 2 | [Antoine Wodniack](https://wodniack.dev/) | Creative developer | France | A page in two inks, red and black, whose line field bends like cloth as you move. | [Awwwards Portfolio Honors, Nov 2024](https://www.awwwards.com/sites/aw-portfolio) |
 | 3 | [Jesper Landberg](https://jesperlandberg.com/) | Design engineer | Sweden | Projects sit on one long curved screen in the dark, so browsing feels like turning your head. | [Awwwards Portfolio Honors, Aug 2026](https://www.awwwards.com/sites/jesper-landberg-4) |
 | 4 | [Aristide Benoist](https://aristidebenoist.com/) | Independent developer | not stated | Thin vertical slices of each project open into full images, with very little text on the page. | [Awwwards Site of the Month, Jun 2021](https://www.awwwards.com/sites/aristide-portfolio-2021) |
@@ -31,7 +31,7 @@ All sites were opened and looked at on 26 December 2026.
 | 18 | [Yannis Yannakopoulos](https://neundex.com/) | Creative developer | Greece | Warns you about weird motion before you enter, then keeps the promise. | [Codrops, 2025](https://tympanus.net/codrops/2025/03/06/developer-spotlight-yannis-yannakopoulos/) |
 | 19 | [Juan Mora Romero](https://juanmoraromero.com/) | Designer and developer | not stated | Projects start as plain coloured shapes on a dark grid, like a Bauhaus exercise. | [Codrops, 2026](https://tympanus.net/codrops/2026/10/22/juan-mora-romero-portfolio/) |
 | 20 | [Ed Hinrichsen](https://edwardh.io/) | Full stack software engineer | not stated | An amber terminal glows on a curved old monitor, and you can type commands into it. | [Awwwards Honorable Mention, May 4, 2022](https://www.awwwards.com/sites/personal-website-2) |
-| 21 | [Oskar Koli](https://koli.io/) | Creative developer | Netherlands and Finland | His initials spell OK, so OK fills the screen in orange. The rest is a plain index. | [Awwwards Honorable Mention, Oct 24, 2022](https://www.awwwards.com/sites/oskar-koli-freelance-portfolio-1) |
+| 21 | [Oskar Koli](https://koli.io/) | Creative developer | Netherlands and Finland | His initials spell OK, so OK fills the screen in orange. The rest is a plain index. | Own judgement |
 | 22 | [Katia Smet](https://katiasmet.com/) | Creative developer | Belgium | A pink field with drifting petals and ornate lettering, far from the usual dark developer site. | Own judgement |
 | 23 | [Hon Tran](https://hontran.dev/) | Creative developer | Vietnam | Presented as an engineering drawing, with title block, dimensions and figure numbers. | Own judgement |
 | 24 | [Luis Bizarro](https://bizar.ro/) | Creative technologist | United States | Cassette tapes float in black and white around you, and projects are found among them. | Own judgement |
@@ -72,31 +72,31 @@ All sites were opened and looked at on 26 December 2026.
 | 2 | [David Whyte](https://davidwhyte.com/experience) | Poet | not stated | Lines of verse appear while a watercolour landscape paints itself around them. | [Awwwards Site of the Month, Dec 2024](https://www.awwwards.com/sites/david-whyte-experience) |
 | 3 | [Alan Menken](https://alanmenken.com/) | Composer and songwriter | United States | Opens with sound and film scenes before leading into a lifetime of scores. | [Awwwards Site of the Month, May 2020](https://www.awwwards.com/sites/alan-menken) |
 | 4 | [Synchrodogs](https://synchrodogs.com/) | Artist duo: Roman Noven and Tania Shcheglova | Ukraine | Oversized type in earth colours above strange, dreamlike photographs of bodies in nature. | [Awwwards Site of the Month, Aug 2023](https://www.awwwards.com/sites/synchrodogs-portfolio) |
-| 5 | [Daddy Yankee](https://daddyyankee.com/) | Musician | Puerto Rico | A sharp monogram on flat blue opens into a story told with sound. | [Awwwards Business and Services Honors, Oct 2026](https://www.awwwards.com/sites/daddy-yankee) |
+| 5 | [Daddy Yankee](https://daddyyankee.com/) | Musician | Puerto Rico | A sharp monogram on flat blue opens into huge yellow titles, photo collage and a timeline of his career. | [Awwwards Business and Services Honors, Oct 2026](https://www.awwwards.com/sites/daddy-yankee) |
 | 6 | [Charles Leclerc](https://charlesleclerc.com/) | Formula 1 driver | Monaco | Stretched condensed type and full-width race film, divided into chapters of his life. | [Awwwards Site of the Day, Apr 24, 2025](https://www.awwwards.com/sites/charles-leclerc) |
 | 7 | [Trevor Noah](https://trevornoah.com/) | Comedian and author | South Africa | The top of his head is torn open, and his books, shows and microphone come out. | [Awwwards Site of the Day, Sep 3, 2026](https://www.awwwards.com/sites/trevor-noah) |
 | 8 | [Stefanos Tsitsipas](https://tsitsipas.com/) | Tennis player | Greece | He is shown as a cracked marble statue on court blue, tying the sport to his country. | [Codrops, 2026](https://tympanus.net/codrops/2026/07/01/sculpting-a-digital-athlete-capturing-stefanos-tsitsipas-beyond-the-court/) |
 | 9 | [Nick Ho](https://nickho-motorsports.nl/) | Racing driver | Netherlands | Race dates scroll past while his car, seen from above, drives down the page. | [Awwwards Site of the Day, Oct 11, 2026](https://www.awwwards.com/sites/nick-ho) |
 | 10 | [David Alaba](https://davidalaba.com/) | Footballer | Austria | His life from childhood on, with film playing inside very large letters. | [Awwwards Site of the Day, Oct 6, 2025](https://www.awwwards.com/sites/david-alaba) |
-| 11 | [Ousmane Dembélé](https://ousmaneballondor.fr/) | Footballer | France | Gold particles gather into a ball on cream paper to mark one award. | [Awwwards Site of the Day, Dec 24, 2025](https://www.awwwards.com/sites/ousmane-dembele-ballon-dor) |
+| 11 | [Emmett Shine](https://emmettshine.com/) | Designer and founder | United States | His whole career, companies, family and hobbies written as one plain phone note. | Own judgement |
 | 12 | [Mathieu Crepel](https://mathieu-crepel.com/) | Snowboarder and surfer | France | Huge type set into mountain photographs, with career medals placed as small labels. | [Awwwards Site of the Day, Oct 1, 2024](https://www.awwwards.com/sites/mathieu-crepel) |
 | 13 | [Jason Bergh](https://jasonbergh.com/) | Film director and producer | United States | Film titles split left and right of a moving frame, like credits meeting the picture. | [Awwwards Site of the Day, Mar 3, 2026](https://www.awwwards.com/sites/jason-bergh) |
 | 14 | [Mark Clennon](https://markclennon.com/) | Photographer and director | not stated | A dark, uneven wall of portraits where the pictures decide the layout. | [Awwwards Site of the Day, Mar 6, 2025](https://www.awwwards.com/sites/mark-clennon) |
 | 15 | [Julien Calot](https://juliencalot.com/) | Painter | France and United States | Paintings fill the whole screen, and you can browse them by colour. | [Awwwards Site of the Day, Jul 8, 2026](https://www.awwwards.com/sites/julien-calot) |
 | 16 | [Paul Kalkbrenner](https://paulkalkbrenner.net/) | Electronic musician | Germany | Strict black, white and grey, with a small film window set inside his name. | [Awwwards Site of the Day, Sep 2, 2026](https://www.awwwards.com/sites/paul-kalkbrenner) |
-| 17 | [Pharrell Williams](https://pharrellwilliams.com/) | Musician and designer | United States | The home page is a cartoon of him that you dress from his wardrobe. | [Awwwards Site of the Day, Jun 6, 2016](https://www.awwwards.com/sites/pharrell-williams-personal-website) |
-| 18 | [Korty](https://kortyeo.com/) | Filmmaker and video creator | Nigeria | Every video series gets its own sticker-like logo on a soft rainbow background. | [Awwwards Site of the Day, May 14, 2022](https://www.awwwards.com/sites/korty-eo) |
+| 17 | [Pharrell Williams](https://pharrellwilliams.com/) | Musician and designer | United States | The home page is a cartoon of him that you dress from his wardrobe. | Own judgement |
+| 18 | [Korty](https://kortyeo.com/) | Filmmaker and video creator | Nigeria | Every video series gets its own sticker-like logo on a soft rainbow background. | Own judgement |
 | 19 | [Youssri Rahman](https://youssrirahman.com/) | Marketing director | France | A marketing career shown like a fashion magazine: one name, one moving row of campaign pictures. | [Awwwards Site of the Day, Dec 13, 2022](https://www.awwwards.com/sites/youssri-rahman-1) |
 | 20 | [Sadok Cervantes](https://sadok.mx/) | Designer, engineer and entrepreneur | Mexico | A 3D handheld console you switch on. His career runs on its screen. | [Awwwards Honorable Mention, Nov 13, 2026](https://www.awwwards.com/sites/sadok-cervantes-portfolio) |
 | 21 | [Neil Young](https://neilyoungarchives.com/) | Musician | Canada and United States | A lifetime of recordings kept in a wooden filing cabinet with drawers, dials and notes. | Own judgement |
 | 22 | [Stromae](https://stromae.com/) | Musician | Belgium | One continuous collage of flowers, soldiers and paper lace that you travel through. | Own judgement |
 | 23 | [Jannik Sinner](https://janniksinner.com/) | Tennis player | Italy | Chapters on the slopes, the court and the foundation, with elegant italic type and film. | Own judgement |
-| 24 | [David Lynch](https://davidlynch.com/) | Filmmaker and artist (estate) | United States | A test screen to calibrate your picture and sound before you go in. Exactly his humour. | Own judgement |
+| 24 | [Laurel Schwulst](https://laurelschwulst.com/) | Artist, writer and teacher | United States | Essays, websites, a bird kite and a perfume book share one calm cream page with a soft green shape. | Own judgement |
 | 25 | [J.K. Rowling](https://jkrowling.com/) | Author | United Kingdom | A desk covered in objects, with one door for adults and another for children. | Own judgement |
 | 26 | [L.S. Slough](https://catherinesadventuresinwonderland.com/) | Novelist | not stated | A novel told through a typewriter, red thread and hand-made collages. | Own judgement |
 | 27 | [Sophia Amoruso](https://sophiaamoruso.com/) | Founder and investor | United States | The company she built and what became of it, told in blunt large type and dry jokes. | Own judgement |
-| 28 | [Will Guidara](https://willguidara.com/) | Restaurateur and author | United States | One handwritten word in the headline and warm butter yellow carry the idea of hospitality. | Own judgement |
-| 29 | [Ridin Dinesh](https://kerago.co/) | Founder of Kerago | Thailand | A cloud of light tells his story in his own voice, then answers your questions. | Own judgement |
+| 28 | [Kilian Jornet](https://kilianjornet.cat/) | Mountain athlete and founder | Spain | One life in three parts, athlete, entrepreneur and activist, led by a peak drawn from his initials. | Own judgement |
+| 29 | [Ridin Dinesh](https://kerago.co/) | Founder of Kerago | Thailand | A cloud of light tells his story in his own voice, then invites your questions. | Own judgement |
 | 30 | [Jean-Marc Le Doux](https://jeanmarcledoux.com/) | Founder of Terraform | not stated | A moonlit mansion mystery that begins when you break the wax seal on a letter. | Own judgement |
 | 31 | [Tobias van Schneider](https://vanschneider.com/) | Designer and founder | United States | Built like a private house with its own crest, holding essays, books, mixtapes and photographs. | Own judgement |
 | 32 | [Julian Shapiro](https://julian.com/) | Founder and writer | not stated | Handbooks on writing, startups and hi-fi, dressed as an old illustrated journal. | Own judgement |

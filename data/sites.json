@@ -8,8 +8,8 @@
     "why": "You drive a small jeep around a 3D world, and the projects are places you run into.",
     "evidence": {
       "type": "award",
-      "label": "Awwwards Site of the Year 2019",
-      "url": "https://www.awwwards.com/sites/bruno-simon-portfolio"
+      "label": "Awwwards Portfolio Honors, Dec 2025",
+      "url": "https://www.awwwards.com/sites/brunos-portfolio"
     },
     "checked": "2026-12-26"
   },
@@ -283,9 +283,7 @@
     "country": "Netherlands and Finland",
     "why": "His initials spell OK, so OK fills the screen in orange. The rest is a plain index.",
     "evidence": {
-      "type": "award",
-      "label": "Awwwards Honorable Mention, Oct 24, 2022",
-      "url": "https://www.awwwards.com/sites/oskar-koli-freelance-portfolio-1"
+      "type": "judgement"
     },
     "checked": "2026-12-26"
   },
@@ -699,7 +697,7 @@
     "url": "https://daddyyankee.com/",
     "role": "Musician",
     "country": "Puerto Rico",
-    "why": "A sharp monogram on flat blue opens into a story told with sound.",
+    "why": "A sharp monogram on flat blue opens into huge yellow titles, photo collage and a timeline of his career.",
     "evidence": {
       "type": "award",
       "label": "Awwwards Business and Services Honors, Oct 2026",
@@ -779,15 +777,13 @@
   },
   {
     "list": "people",
-    "name": "Ousmane Dembélé",
-    "url": "https://ousmaneballondor.fr/",
-    "role": "Footballer",
-    "country": "France",
-    "why": "Gold particles gather into a ball on cream paper to mark one award.",
+    "name": "Emmett Shine",
+    "url": "https://emmettshine.com/",
+    "role": "Designer and founder",
+    "country": "United States",
+    "why": "His whole career, companies, family and hobbies written as one plain phone note.",
     "evidence": {
-      "type": "award",
-      "label": "Awwwards Site of the Day, Dec 24, 2025",
-      "url": "https://www.awwwards.com/sites/ousmane-dembele-ballon-dor"
+      "type": "judgement"
     },
     "checked": "2026-12-26"
   },
@@ -869,9 +865,7 @@
     "country": "United States",
     "why": "The home page is a cartoon of him that you dress from his wardrobe.",
     "evidence": {
-      "type": "award",
-      "label": "Awwwards Site of the Day, Jun 6, 2016",
-      "url": "https://www.awwwards.com/sites/pharrell-williams-personal-website"
+      "type": "judgement"
     },
     "checked": "2026-12-26"
   },
@@ -883,9 +877,7 @@
     "country": "Nigeria",
     "why": "Every video series gets its own sticker-like logo on a soft rainbow background.",
     "evidence": {
-      "type": "award",
-      "label": "Awwwards Site of the Day, May 14, 2022",
-      "url": "https://www.awwwards.com/sites/korty-eo"
+      "type": "judgement"
     },
     "checked": "2026-12-26"
   },
@@ -955,11 +947,11 @@
   },
   {
     "list": "people",
-    "name": "David Lynch",
-    "url": "https://davidlynch.com/",
-    "role": "Filmmaker and artist (estate)",
+    "name": "Laurel Schwulst",
+    "url": "https://laurelschwulst.com/",
+    "role": "Artist, writer and teacher",
     "country": "United States",
-    "why": "A test screen to calibrate your picture and sound before you go in. Exactly his humour.",
+    "why": "Essays, websites, a bird kite and a perfume book share one calm cream page with a soft green shape.",
     "evidence": {
       "type": "judgement"
     },
@@ -1003,11 +995,11 @@
   },
   {
     "list": "people",
-    "name": "Will Guidara",
-    "url": "https://willguidara.com/",
-    "role": "Restaurateur and author",
-    "country": "United States",
-    "why": "One handwritten word in the headline and warm butter yellow carry the idea of hospitality.",
+    "name": "Kilian Jornet",
+    "url": "https://kilianjornet.cat/",
+    "role": "Mountain athlete and founder",
+    "country": "Spain",
+    "why": "One life in three parts, athlete, entrepreneur and activist, led by a peak drawn from his initials.",
     "evidence": {
       "type": "judgement"
     },
@@ -1019,7 +1011,7 @@
     "url": "https://kerago.co/",
     "role": "Founder of Kerago",
     "country": "Thailand",
-    "why": "A cloud of light tells his story in his own voice, then answers your questions.",
+    "why": "A cloud of light tells his story in his own voice, then invites your questions.",
     "evidence": {
       "type": "judgement"
     },
