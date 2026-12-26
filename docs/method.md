@@ -35,5 +35,6 @@ Every site was opened in a browser and looked at before it was listed. A site th
 ## Known limits
 
 - Awwwards and Codrops lean towards Europe, North America and motion-heavy work. That lean is still visible in the list.
-- Country is where the person says they work or come from. When their own pages do not say, the field reads "not stated".
+- Country is where the person says they work or come from. For well-known public figures it is their widely published home country. When neither is clear, the field reads "not stated".
 - Sites change. The date in `data/sites.json` is the day each one was last checked.
+- Codrops answers scripts with 403, so `check-links.mjs` reports those five article links even though they open in a browser.

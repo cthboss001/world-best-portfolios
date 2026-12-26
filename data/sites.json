@@ -1,0 +1,1280 @@
+[
+  {
+    "list": "engineers",
+    "name": "Bruno Simon",
+    "url": "https://bruno-simon.com/",
+    "role": "Creative developer",
+    "country": "France",
+    "why": "You drive a small jeep around a 3D world, and the projects are places you run into.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Year 2019",
+      "url": "https://www.awwwards.com/sites/bruno-simon-portfolio"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Antoine Wodniack",
+    "url": "https://wodniack.dev/",
+    "role": "Creative developer",
+    "country": "France",
+    "why": "A page in two inks, red and black, whose line field bends like cloth as you move.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Portfolio Honors, Nov 2024",
+      "url": "https://www.awwwards.com/sites/aw-portfolio"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Jesper Landberg",
+    "url": "https://jesperlandberg.com/",
+    "role": "Design engineer",
+    "country": "Sweden",
+    "why": "Projects sit on one long curved screen in the dark, so browsing feels like turning your head.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Portfolio Honors, Aug 2026",
+      "url": "https://www.awwwards.com/sites/jesper-landberg-4"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Aristide Benoist",
+    "url": "https://aristidebenoist.com/",
+    "role": "Independent developer",
+    "country": "not stated",
+    "why": "Thin vertical slices of each project open into full images, with very little text on the page.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Month, Jun 2021",
+      "url": "https://www.awwwards.com/sites/aristide-portfolio-2021"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Niccolò Miranda",
+    "url": "https://niccolomiranda.com/",
+    "role": "Designer and developer",
+    "country": "Netherlands",
+    "why": "The whole portfolio is a newspaper: paper texture, columns, and a masthead you drag sideways.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Month, Nov 2021",
+      "url": "https://www.awwwards.com/sites/miranda-paper-portfolio"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Henry Heffernan",
+    "url": "https://henryheffernan.com/",
+    "role": "Software engineer",
+    "country": "United States",
+    "why": "It boots like an old PC, then shows a 3D desk whose monitor holds the portfolio.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Dustin Brett",
+    "url": "https://dustinbrett.com/",
+    "role": "Senior software engineer",
+    "country": "Canada",
+    "why": "A working desktop operating system in the browser, with files, windows and Doom.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Jo Ben'Etuk",
+    "url": "https://jobenetuk.dev/",
+    "role": "Frontend engineer and creative developer",
+    "country": "Nigeria",
+    "why": "Projects form a ring around an empty centre, with a clock in the corner and a command field.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Jul 29, 2024",
+      "url": "https://www.awwwards.com/sites/jo-benetuk-portfolio-24"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Surya Aditya",
+    "url": "https://surya-aditya.com/",
+    "role": "Web developer",
+    "country": "Indonesia",
+    "why": "The name fills the full width in heavy condensed capitals, with one small portrait far below it.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Dec 24, 2026",
+      "url": "https://www.awwwards.com/sites/surya-aditya-2"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Guillaume Colombel",
+    "url": "https://guillaumecolombel.fr/",
+    "role": "Creative developer",
+    "country": "France",
+    "why": "A single floating shape holds each project and changes from wireframe to finished material.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Oct 28, 2026",
+      "url": "https://www.awwwards.com/sites/g-colombel-portfolio-2026"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Edoardo Lunardi",
+    "url": "https://edoardolunardi.dev/",
+    "role": "Design engineer",
+    "country": "Austria",
+    "why": "A dithered black desktop with small stacked windows and a film strip of work along the bottom.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Nov 22, 2025",
+      "url": "https://www.awwwards.com/sites/edoardo-lunardi"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Stefan Vitasović",
+    "url": "https://stefanvitasovic.dev/",
+    "role": "Creative developer",
+    "country": "Sweden",
+    "why": "Stacked bars of project images shift like a data chart while the letters of the name repeat above.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Sep 20, 2025",
+      "url": "https://www.awwwards.com/sites/stefan-vitasovic-portfolio25"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Francesco Michelini",
+    "url": "https://francescomichelini.com/",
+    "role": "Creative developer",
+    "country": "Italy",
+    "why": "Looks like the panel of a piece of equipment: olive on bone, stencil labels, projects sliced into strips.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Portfolio Honors, Nov 2023",
+      "url": "https://www.awwwards.com/sites/francesco-michelini-folio23"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Eduard Bodak",
+    "url": "https://eduardbodak.com/",
+    "role": "Designer and developer",
+    "country": "Germany",
+    "why": "Services are dealt as playing cards that fan out and flip as you scroll.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Jun 14, 2025",
+      "url": "https://www.awwwards.com/sites/eduard-bodak-portfolio"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Dennis Snellenberg",
+    "url": "https://dennissnellenberg.com/",
+    "role": "Designer and developer",
+    "country": "Netherlands",
+    "why": "One portrait and one name running across the screen. The motion is so well tuned that nothing else is needed.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Apr 4, 2022",
+      "url": "https://www.awwwards.com/sites/dennis-snellenberg"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Jorge Toloza",
+    "url": "https://jorgetoloza.co/",
+    "role": "Creative developer",
+    "country": "Colombia",
+    "why": "The name is set as a loose stack of serif letters with handwritten notes drifting around it.",
+    "evidence": {
+      "type": "feature",
+      "label": "Codrops, 2025",
+      "url": "https://tympanus.net/codrops/2025/03/27/developer-spotlight-jorge-toloza/"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Quentin Hocdé",
+    "url": "https://quentinhocde.com/",
+    "role": "Creative technologist and developer",
+    "country": "Belgium",
+    "why": "Very wide type over a slow grey smoke field, and almost nothing else.",
+    "evidence": {
+      "type": "feature",
+      "label": "Codrops, 2025",
+      "url": "https://tympanus.net/codrops/2025/01/31/developer-spotlight-quentin-hocde/"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Yannis Yannakopoulos",
+    "url": "https://neundex.com/",
+    "role": "Creative developer",
+    "country": "Greece",
+    "why": "Warns you about weird motion before you enter, then keeps the promise.",
+    "evidence": {
+      "type": "feature",
+      "label": "Codrops, 2025",
+      "url": "https://tympanus.net/codrops/2025/03/06/developer-spotlight-yannis-yannakopoulos/"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Juan Mora Romero",
+    "url": "https://juanmoraromero.com/",
+    "role": "Designer and developer",
+    "country": "not stated",
+    "why": "Projects start as plain coloured shapes on a dark grid, like a Bauhaus exercise.",
+    "evidence": {
+      "type": "feature",
+      "label": "Codrops, 2026",
+      "url": "https://tympanus.net/codrops/2026/10/22/juan-mora-romero-portfolio/"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Ed Hinrichsen",
+    "url": "https://edwardh.io/",
+    "role": "Full stack software engineer",
+    "country": "not stated",
+    "why": "An amber terminal glows on a curved old monitor, and you can type commands into it.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Honorable Mention, May 4, 2022",
+      "url": "https://www.awwwards.com/sites/personal-website-2"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Oskar Koli",
+    "url": "https://koli.io/",
+    "role": "Creative developer",
+    "country": "Netherlands and Finland",
+    "why": "His initials spell OK, so OK fills the screen in orange. The rest is a plain index.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Honorable Mention, Oct 24, 2022",
+      "url": "https://www.awwwards.com/sites/oskar-koli-freelance-portfolio-1"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Katia Smet",
+    "url": "https://katiasmet.com/",
+    "role": "Creative developer",
+    "country": "Belgium",
+    "why": "A pink field with drifting petals and ornate lettering, far from the usual dark developer site.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Hon Tran",
+    "url": "https://hontran.dev/",
+    "role": "Creative developer",
+    "country": "Vietnam",
+    "why": "Presented as an engineering drawing, with title block, dimensions and figure numbers.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Luis Bizarro",
+    "url": "https://bizar.ro/",
+    "role": "Creative technologist",
+    "country": "United States",
+    "why": "Cassette tapes float in black and white around you, and projects are found among them.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Patrick Heng",
+    "url": "https://patrickheng.com/",
+    "role": "Creative developer",
+    "country": "France",
+    "why": "Flat circles in bright colours bounce and swallow each other between projects.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "David Heckhoff",
+    "url": "https://david-hckh.com/",
+    "role": "Web developer",
+    "country": "Germany",
+    "why": "A small 3D version of him works at a desk, then turns into a hologram as you scroll.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Michal Zalobny",
+    "url": "https://michalzalobny.com/",
+    "role": "Software engineer",
+    "country": "not stated",
+    "why": "Projects stand in a row like records in a crate, drawn by a WebGL engine he wrote himself.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Jose Sentis",
+    "url": "https://josesentis.com/",
+    "role": "Creative developer",
+    "country": "Spain",
+    "why": "A sheet of film twists through soft light and carries the projects on its surface.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Takumi Hasegawa",
+    "url": "https://unshift.jp/",
+    "role": "Creative and front-end developer",
+    "country": "Japan",
+    "why": "A pale 3D form turns slowly over a pattern of nested squares, and visitors get a settings panel.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Keita Yamada",
+    "url": "https://p5aholic.me/",
+    "role": "Designer and developer",
+    "country": "Japan",
+    "why": "A grey page with a cloud of fine grain that slowly changes shape. Very quiet and exact.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Bartosz Ciechanowski",
+    "url": "https://ciechanow.ski/",
+    "role": "Writer of interactive articles",
+    "country": "not stated",
+    "why": "Long articles where every diagram is a working model you can turn, such as the Moon in its orbit.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Steven Wittens",
+    "url": "https://acko.net/",
+    "role": "Graphics programmer",
+    "country": "not stated",
+    "why": "A header of woven 3D ribbons above essays on graphics, maths and code.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Josh W. Comeau",
+    "url": "https://joshwcomeau.com/",
+    "role": "Software engineer and teacher",
+    "country": "not stated",
+    "why": "Tutorials with small playful details everywhere, under a rainbow with a 3D figure of the author.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Sam Rose",
+    "url": "https://samwho.dev/",
+    "role": "Programmer and writer",
+    "country": "United Kingdom",
+    "why": "Explains queues, retries and load with small animated machines. The logo is a six-key keyboard.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Lynn Fisher",
+    "url": "https://lynnandtonic.com/",
+    "role": "Web designer and CSS developer",
+    "country": "United States",
+    "why": "Redesigned again and again. Version 19 is a book's contents page.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Robb Owen",
+    "url": "https://robbowen.digital/",
+    "role": "Creative developer",
+    "country": "United Kingdom",
+    "why": "A line-drawn portrait, a triangle logo and the SynthWave '84 theme all share one drawing style.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Jhey Tompkins",
+    "url": "https://jhey.dev/",
+    "role": "Designer and engineer",
+    "country": "United States",
+    "why": "A plain spec sheet on grid paper with a bear, a signature and many small CSS surprises.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Brad Woods",
+    "url": "https://garden.bradwoods.io/",
+    "role": "Front-end engineer",
+    "country": "Australia",
+    "why": "A digital garden printed like an old mail-order catalogue, with engravings for each topic.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Anders Hoff",
+    "url": "https://inconvergent.net/",
+    "role": "Generative artist and programmer",
+    "country": "Norway",
+    "why": "Sharp beams of generated light sit behind the page. The code is the subject of the site.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Chánh Đại",
+    "url": "https://chanhdai.com/",
+    "role": "Design engineer",
+    "country": "Vietnam",
+    "why": "A technical drawing with rulers, hatching and handwritten notes, used as a component library.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Maxime Heckel",
+    "url": "https://blog.maximeheckel.com/",
+    "role": "Software engineer",
+    "country": "United States",
+    "why": "Shader essays with live demos, opened by a particle loop on deep blue.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Varun Vachhar",
+    "url": "https://varun.ca/",
+    "role": "DX engineer and generative artist",
+    "country": "Canada",
+    "why": "One-bit dither patterns with channels you can switch, next to a gallery of generated prints.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Devine Lu Linvega",
+    "url": "https://wiki.xxiivv.com/",
+    "role": "Programmer, artist and musician",
+    "country": "not stated",
+    "why": "A personal wiki kept since 2008 in black and white, with its own symbols and invented language.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Tim Holman",
+    "url": "https://tholman.com/",
+    "role": "Engineer and maker",
+    "country": "United States",
+    "why": "Hundreds of project names flow around the page in waves, and each one is a link.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Henry Desroches",
+    "url": "https://henry.codes/",
+    "role": "Creative developer",
+    "country": "United States",
+    "why": "A gothic broadsheet with huge condensed headlines and bitmap knights and birds.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Dennis Piskovatskov",
+    "url": "https://javaee.solutions/",
+    "role": "Java solution architect",
+    "country": "not stated",
+    "why": "His career is a tower under construction, one floor per job, with lit windows you can look into.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Lauri Karjalainen",
+    "url": "https://laurikarjalainen.com/",
+    "role": "Software engineer",
+    "country": "Finland",
+    "why": "One Windows 98 dialog box on a cloudy sky. A whole portfolio in a single window.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Amelia Wattenberger",
+    "url": "https://wattenberger.com/",
+    "role": "Research engineer",
+    "country": "not stated",
+    "why": "Large friendly serif type and hand-made badges in front of visual essays on code and data.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Soham Bharambe",
+    "url": "https://soham.sh/",
+    "role": "Backend developer",
+    "country": "India",
+    "why": "Black, red and torn-paper type, like a comic poster, for someone who writes backends.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "engineers",
+    "name": "Bret Victor",
+    "url": "https://worrydream.com/",
+    "role": "Interface researcher",
+    "country": "not stated",
+    "why": "Decades of work as one typed list on night blue, with a windmill and a rider in the margin.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Lando Norris",
+    "url": "https://landonorris.com/",
+    "role": "Formula 1 driver",
+    "country": "United Kingdom",
+    "why": "His portrait reveals different helmets as you move over it. Type and colour come from his racing kit.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Year 2025",
+      "url": "https://www.awwwards.com/sites/lando-norris"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "David Whyte",
+    "url": "https://davidwhyte.com/experience",
+    "role": "Poet",
+    "country": "not stated",
+    "why": "Lines of verse appear while a watercolour landscape paints itself around them.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Month, Dec 2024",
+      "url": "https://www.awwwards.com/sites/david-whyte-experience"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Alan Menken",
+    "url": "https://alanmenken.com/",
+    "role": "Composer and songwriter",
+    "country": "United States",
+    "why": "Opens with sound and film scenes before leading into a lifetime of scores.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Month, May 2020",
+      "url": "https://www.awwwards.com/sites/alan-menken"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Synchrodogs",
+    "url": "https://synchrodogs.com/",
+    "role": "Artist duo: Roman Noven and Tania Shcheglova",
+    "country": "Ukraine",
+    "why": "Oversized type in earth colours above strange, dreamlike photographs of bodies in nature.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Month, Aug 2023",
+      "url": "https://www.awwwards.com/sites/synchrodogs-portfolio"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Daddy Yankee",
+    "url": "https://daddyyankee.com/",
+    "role": "Musician",
+    "country": "Puerto Rico",
+    "why": "A sharp monogram on flat blue opens into a story told with sound.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Business and Services Honors, Oct 2026",
+      "url": "https://www.awwwards.com/sites/daddy-yankee"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Charles Leclerc",
+    "url": "https://charlesleclerc.com/",
+    "role": "Formula 1 driver",
+    "country": "Monaco",
+    "why": "Stretched condensed type and full-width race film, divided into chapters of his life.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Apr 24, 2025",
+      "url": "https://www.awwwards.com/sites/charles-leclerc"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Trevor Noah",
+    "url": "https://trevornoah.com/",
+    "role": "Comedian and author",
+    "country": "South Africa",
+    "why": "The top of his head is torn open, and his books, shows and microphone come out.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Sep 3, 2026",
+      "url": "https://www.awwwards.com/sites/trevor-noah"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Stefanos Tsitsipas",
+    "url": "https://tsitsipas.com/",
+    "role": "Tennis player",
+    "country": "Greece",
+    "why": "He is shown as a cracked marble statue on court blue, tying the sport to his country.",
+    "evidence": {
+      "type": "feature",
+      "label": "Codrops, 2026",
+      "url": "https://tympanus.net/codrops/2026/07/01/sculpting-a-digital-athlete-capturing-stefanos-tsitsipas-beyond-the-court/"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Nick Ho",
+    "url": "https://nickho-motorsports.nl/",
+    "role": "Racing driver",
+    "country": "Netherlands",
+    "why": "Race dates scroll past while his car, seen from above, drives down the page.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Oct 11, 2026",
+      "url": "https://www.awwwards.com/sites/nick-ho"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "David Alaba",
+    "url": "https://davidalaba.com/",
+    "role": "Footballer",
+    "country": "Austria",
+    "why": "His life from childhood on, with film playing inside very large letters.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Oct 6, 2025",
+      "url": "https://www.awwwards.com/sites/david-alaba"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Ousmane Dembélé",
+    "url": "https://ousmaneballondor.fr/",
+    "role": "Footballer",
+    "country": "France",
+    "why": "Gold particles gather into a ball on cream paper to mark one award.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Dec 24, 2025",
+      "url": "https://www.awwwards.com/sites/ousmane-dembele-ballon-dor"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Mathieu Crepel",
+    "url": "https://mathieu-crepel.com/",
+    "role": "Snowboarder and surfer",
+    "country": "France",
+    "why": "Huge type set into mountain photographs, with career medals placed as small labels.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Oct 1, 2024",
+      "url": "https://www.awwwards.com/sites/mathieu-crepel"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Jason Bergh",
+    "url": "https://jasonbergh.com/",
+    "role": "Film director and producer",
+    "country": "United States",
+    "why": "Film titles split left and right of a moving frame, like credits meeting the picture.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Mar 3, 2026",
+      "url": "https://www.awwwards.com/sites/jason-bergh"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Mark Clennon",
+    "url": "https://markclennon.com/",
+    "role": "Photographer and director",
+    "country": "not stated",
+    "why": "A dark, uneven wall of portraits where the pictures decide the layout.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Mar 6, 2025",
+      "url": "https://www.awwwards.com/sites/mark-clennon"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Julien Calot",
+    "url": "https://juliencalot.com/",
+    "role": "Painter",
+    "country": "France and United States",
+    "why": "Paintings fill the whole screen, and you can browse them by colour.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Jul 8, 2026",
+      "url": "https://www.awwwards.com/sites/julien-calot"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Paul Kalkbrenner",
+    "url": "https://paulkalkbrenner.net/",
+    "role": "Electronic musician",
+    "country": "Germany",
+    "why": "Strict black, white and grey, with a small film window set inside his name.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Sep 2, 2026",
+      "url": "https://www.awwwards.com/sites/paul-kalkbrenner"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Pharrell Williams",
+    "url": "https://pharrellwilliams.com/",
+    "role": "Musician and designer",
+    "country": "United States",
+    "why": "The home page is a cartoon of him that you dress from his wardrobe.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Jun 6, 2016",
+      "url": "https://www.awwwards.com/sites/pharrell-williams-personal-website"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Korty",
+    "url": "https://kortyeo.com/",
+    "role": "Filmmaker and video creator",
+    "country": "Nigeria",
+    "why": "Every video series gets its own sticker-like logo on a soft rainbow background.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, May 14, 2022",
+      "url": "https://www.awwwards.com/sites/korty-eo"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Youssri Rahman",
+    "url": "https://youssrirahman.com/",
+    "role": "Marketing director",
+    "country": "France",
+    "why": "A marketing career shown like a fashion magazine: one name, one moving row of campaign pictures.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Site of the Day, Dec 13, 2022",
+      "url": "https://www.awwwards.com/sites/youssri-rahman-1"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Sadok Cervantes",
+    "url": "https://sadok.mx/",
+    "role": "Designer, engineer and entrepreneur",
+    "country": "Mexico",
+    "why": "A 3D handheld console you switch on. His career runs on its screen.",
+    "evidence": {
+      "type": "award",
+      "label": "Awwwards Honorable Mention, Nov 13, 2026",
+      "url": "https://www.awwwards.com/sites/sadok-cervantes-portfolio"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Neil Young",
+    "url": "https://neilyoungarchives.com/",
+    "role": "Musician",
+    "country": "Canada and United States",
+    "why": "A lifetime of recordings kept in a wooden filing cabinet with drawers, dials and notes.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Stromae",
+    "url": "https://stromae.com/",
+    "role": "Musician",
+    "country": "Belgium",
+    "why": "One continuous collage of flowers, soldiers and paper lace that you travel through.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Jannik Sinner",
+    "url": "https://janniksinner.com/",
+    "role": "Tennis player",
+    "country": "Italy",
+    "why": "Chapters on the slopes, the court and the foundation, with elegant italic type and film.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "David Lynch",
+    "url": "https://davidlynch.com/",
+    "role": "Filmmaker and artist (estate)",
+    "country": "United States",
+    "why": "A test screen to calibrate your picture and sound before you go in. Exactly his humour.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "J.K. Rowling",
+    "url": "https://jkrowling.com/",
+    "role": "Author",
+    "country": "United Kingdom",
+    "why": "A desk covered in objects, with one door for adults and another for children.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "L.S. Slough",
+    "url": "https://catherinesadventuresinwonderland.com/",
+    "role": "Novelist",
+    "country": "not stated",
+    "why": "A novel told through a typewriter, red thread and hand-made collages.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Sophia Amoruso",
+    "url": "https://sophiaamoruso.com/",
+    "role": "Founder and investor",
+    "country": "United States",
+    "why": "The company she built and what became of it, told in blunt large type and dry jokes.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Will Guidara",
+    "url": "https://willguidara.com/",
+    "role": "Restaurateur and author",
+    "country": "United States",
+    "why": "One handwritten word in the headline and warm butter yellow carry the idea of hospitality.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Ridin Dinesh",
+    "url": "https://kerago.co/",
+    "role": "Founder of Kerago",
+    "country": "Thailand",
+    "why": "A cloud of light tells his story in his own voice, then answers your questions.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Jean-Marc Le Doux",
+    "url": "https://jeanmarcledoux.com/",
+    "role": "Founder of Terraform",
+    "country": "not stated",
+    "why": "A moonlit mansion mystery that begins when you break the wax seal on a letter.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Tobias van Schneider",
+    "url": "https://vanschneider.com/",
+    "role": "Designer and founder",
+    "country": "United States",
+    "why": "Built like a private house with its own crest, holding essays, books, mixtapes and photographs.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Julian Shapiro",
+    "url": "https://julian.com/",
+    "role": "Founder and writer",
+    "country": "not stated",
+    "why": "Handbooks on writing, startups and hi-fi, dressed as an old illustrated journal.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Alana Goyal",
+    "url": "https://alanagoyal.com/",
+    "role": "Founder of Basecase Capital",
+    "country": "not stated",
+    "why": "Her life is a set of notes inside a working copy of the Mac desktop.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Gregory Koberger",
+    "url": "https://gkoberger.com/",
+    "role": "Founder of ReadMe",
+    "country": "not stated",
+    "why": "Illustrated desk scene with his owl, then a scrapbook of projects, talks and jokes.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Marc Lou",
+    "url": "https://marclou.com/",
+    "role": "Founder of 43 startups",
+    "country": "not stated",
+    "why": "A public ledger: monthly income for his startups, charted on one page.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Karim Rashid",
+    "url": "https://karimrashid.com/",
+    "role": "Industrial designer",
+    "country": "United States",
+    "why": "Pink, white and curved, like his objects. Each category opens as a full panel.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Robin Sloan",
+    "url": "https://robinsloan.com/",
+    "role": "Novelist and olive oil maker",
+    "country": "United States",
+    "why": "A blackletter headline on orange, then novels, a print shop and olive oil side by side.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Simon Sarris",
+    "url": "https://simonsarris.com/",
+    "role": "Writer, photographer and homebuilder",
+    "country": "not stated",
+    "why": "A menu of five words over full-screen photographs of his house and garden.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Debbie Millman",
+    "url": "https://debbiemillman.com/",
+    "role": "Writer, designer and podcast host",
+    "country": "United States",
+    "why": "Heavy type that names all her jobs at once, over a wall of embossed words.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Shantell Martin",
+    "url": "https://shantellmartin.art/",
+    "role": "Artist",
+    "country": "United Kingdom and United States",
+    "why": "Her black line drawing runs over the page, the menu and herself.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Oliver Jeffers",
+    "url": "https://oliverjeffers.com/",
+    "role": "Artist and author",
+    "country": "United Kingdom",
+    "why": "Yellow brush lettering over his studio, then characters wandering across white space.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Frantz Lamothe",
+    "url": "https://frantz-lamothe.com/",
+    "role": "Painter",
+    "country": "France",
+    "why": "You walk through a round 3D gallery with his paintings on the wall.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Sofia Ossman",
+    "url": "https://sofiaossman.com/",
+    "role": "Children's book illustrator",
+    "country": "United States",
+    "why": "A picture-book meadow where an animal guide walks you to books, sketches and a dress-up game.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Es Devlin",
+    "url": "https://esdevlin.com/",
+    "role": "Artist and stage designer",
+    "country": "United Kingdom",
+    "why": "A single bar of light in the dark, like one of her stages, and a timeline of every work.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Brian Eno",
+    "url": "https://brian-eno.net/",
+    "role": "Musician and artist",
+    "country": "United Kingdom",
+    "why": "Every record as a thin strip of its cover, stacked by year like a core sample.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Leevisa",
+    "url": "https://leevisa.kr/",
+    "role": "Music producer and DJ",
+    "country": "Canada",
+    "why": "The catalogue is a sheet of waveforms, so you see each track before you hear it.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Sougwen Chung",
+    "url": "https://sougwen.com/",
+    "role": "Artist and researcher",
+    "country": "United Kingdom and United States",
+    "why": "Drawings made with robots, shown in slow dark film with almost no interface.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Sputniko!",
+    "url": "https://sputniko.com/",
+    "role": "Artist",
+    "country": "Japan",
+    "why": "Each project is a moving strip of images next to a headline that sounds like fiction.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Tyler Hobbs",
+    "url": "https://tylerxhobbs.com/",
+    "role": "Artist",
+    "country": "United States",
+    "why": "Small works scattered on an invisible grid, laid out much like his generated pieces.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  },
+  {
+    "list": "people",
+    "name": "Melon",
+    "url": "https://melonking.net/",
+    "role": "Web artist",
+    "country": "not stated",
+    "why": "A loud, spinning gateway in the spirit of the 1990s web, leading to a whole made-up land.",
+    "evidence": {
+      "type": "judgement"
+    },
+    "checked": "2026-12-26"
+  }
+]
