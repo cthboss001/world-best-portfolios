@@ -11,7 +11,8 @@
       "label": "Awwwards Portfolio Honors, Dec 2025",
       "url": "https://www.awwwards.com/sites/brunos-portfolio"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -79,7 +80,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -245,7 +247,8 @@
       "label": "Codrops, 2025",
       "url": "https://tympanus.net/codrops/2025/03/06/developer-spotlight-yannis-yannakopoulos/"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -273,7 +276,8 @@
       "label": "Awwwards Honorable Mention, May 4, 2022",
       "url": "https://www.awwwards.com/sites/personal-website-2"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -297,7 +301,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -333,7 +338,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -345,7 +351,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -357,7 +364,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -381,7 +389,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -513,7 +522,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -621,7 +631,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "engineers",
@@ -647,7 +658,8 @@
       "label": "Awwwards Site of the Year 2025",
       "url": "https://www.awwwards.com/sites/lando-norris"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "people",
@@ -661,7 +673,8 @@
       "label": "Awwwards Site of the Month, Dec 2024",
       "url": "https://www.awwwards.com/sites/david-whyte-experience"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "people",
@@ -703,7 +716,8 @@
       "label": "Awwwards Business and Services Honors, Oct 2026",
       "url": "https://www.awwwards.com/sites/daddy-yankee"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "people",
@@ -731,7 +745,8 @@
       "label": "Awwwards Site of the Day, Sep 3, 2026",
       "url": "https://www.awwwards.com/sites/trevor-noah"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "people",
@@ -745,7 +760,8 @@
       "label": "Codrops, 2026",
       "url": "https://tympanus.net/codrops/2026/07/01/sculpting-a-digital-athlete-capturing-stefanos-tsitsipas-beyond-the-court/"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "people",
@@ -907,7 +923,8 @@
       "label": "Awwwards Honorable Mention, Nov 13, 2026",
       "url": "https://www.awwwards.com/sites/sadok-cervantes-portfolio"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "people",
@@ -943,7 +960,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "people",
@@ -1015,7 +1033,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "people",
@@ -1087,7 +1106,8 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   },
   {
     "list": "people",
@@ -1267,6 +1287,7 @@
     "evidence": {
       "type": "judgement"
     },
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "favourite": true
   }
 ]

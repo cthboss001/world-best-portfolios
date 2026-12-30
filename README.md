@@ -6,6 +6,36 @@
 
 All sites were opened and looked at on 26 December 2026.
 
+## My favourites
+
+I opened all 100, and these 21 are the ones I liked most. They appear again in the full lists below.
+
+<!-- favourites:start -->
+| Site | Who | What makes it stand out |
+|---|---|---|
+| [Bruno Simon](https://bruno-simon.com/) | Creative developer | You drive a small jeep around a 3D world, and the projects are places you run into. |
+| [Henry Heffernan](https://henryheffernan.com/) | Software engineer | It boots like an old PC, then shows a 3D desk whose monitor holds the portfolio. |
+| [Yannis Yannakopoulos](https://neundex.com/) | Creative developer | Warns you about weird motion before you enter, then keeps the promise. |
+| [Ed Hinrichsen](https://edwardh.io/) | Full stack software engineer | An amber terminal glows on a curved old monitor, and you can type commands into it. |
+| [Katia Smet](https://katiasmet.com/) | Creative developer | A pink field with drifting petals and ornate lettering, far from the usual dark developer site. |
+| [Patrick Heng](https://patrickheng.com/) | Creative developer | Flat circles in bright colours bounce and swallow each other between projects. |
+| [David Heckhoff](https://david-hckh.com/) | Web developer | A small 3D version of him works at a desk, then turns into a hologram as you scroll. |
+| [Michal Zalobny](https://michalzalobny.com/) | Software engineer | Projects stand in a row like records in a crate, drawn by a WebGL engine he wrote himself. |
+| [Takumi Hasegawa](https://unshift.jp/) | Creative and front-end developer | A pale 3D form turns slowly over a pattern of nested squares, and visitors get a settings panel. |
+| [Chánh Đại](https://chanhdai.com/) | Design engineer | A technical drawing with rulers, hatching and handwritten notes, used as a component library. |
+| [Soham Bharambe](https://soham.sh/) | Backend developer | Black, red and torn-paper type, like a comic poster, for someone who writes backends. |
+| [Lando Norris](https://landonorris.com/) | Formula 1 driver | His portrait reveals different helmets as you move over it. Type and colour come from his racing kit. |
+| [David Whyte](https://davidwhyte.com/experience) | Poet | Lines of verse appear while a watercolour landscape paints itself around them. |
+| [Daddy Yankee](https://daddyyankee.com/) | Musician | A sharp monogram on flat blue opens into huge yellow titles, photo collage and a timeline of his career. |
+| [Trevor Noah](https://trevornoah.com/) | Comedian and author | The top of his head is torn open, and his books, shows and microphone come out. |
+| [Stefanos Tsitsipas](https://tsitsipas.com/) | Tennis player | He is shown as a cracked marble statue on court blue, tying the sport to his country. |
+| [Sadok Cervantes](https://sadok.mx/) | Designer, engineer and entrepreneur | A 3D handheld console you switch on. His career runs on its screen. |
+| [Jannik Sinner](https://janniksinner.com/) | Tennis player | Chapters on the slopes, the court and the foundation, with elegant italic type and film. |
+| [Ridin Dinesh](https://kerago.co/) | Founder of Kerago | A cloud of light tells his story in his own voice, then invites your questions. |
+| [Marc Lou](https://marclou.com/) | Founder of 43 startups | A public ledger: monthly income for his startups, charted on one page. |
+| [Melon](https://melonking.net/) | Web artist | A loud, spinning gateway in the spirit of the 1990s web, leading to a whole made-up land. |
+<!-- favourites:end -->
+
 ## Software engineers
 
 <!-- engineers:start -->
@@ -122,7 +152,7 @@ All sites were opened and looked at on 26 December 2026.
 
 ## Changing the list
 
-The tables are generated. Edit `data/sites.json`, then run:
+The tables are generated. Edit `data/sites.json`, then run the command below. An entry with `"favourite": true` also goes into the favourites table.
 
 ```
 node scripts/build.mjs
